@@ -22,7 +22,7 @@
 
 # 4. Metrics Calculation
 
-[CC Metric](xxx)
+[CC Metric](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/complexity.png)
 
 [FC Metric](xxx)
  
