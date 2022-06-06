@@ -14,7 +14,7 @@
 
 # 3. Commits and Modified Files
 
-[Details Commits](xxx)
+[Details Commits](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/details_commits.png)
 
 [All Commits](xxx)
 
