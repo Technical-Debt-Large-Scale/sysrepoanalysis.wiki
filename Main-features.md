@@ -6,13 +6,13 @@
 
 [New repository](xxx)
 
-## 3. Analysing repository
+## 2.1. Analysing repository
 
 [Status processing...](xxx)
 
 [Status analysed](xxx)
 
-# 4. Commits and Modified Files
+# 3. Commits and Modified Files
 
 [Details Commits](xxx)
 
@@ -20,7 +20,7 @@
 
 [All Modified Files](xxx)
 
-# 5. Metrics Calculation
+# 4. Metrics Calculation
 
 [CC Metric](xxx)
 
@@ -30,11 +30,11 @@
 
 [Composition Metric](xxx)
 
-# 6. Possible Critical Files
+# 5. Possible Critical Files
 
 [Critical Files Report](xxx)
 
-# 7. Ploting Treemap and metrics heatmap
+# 6. Ploting Treemap and metrics heatmap
 
 [Treemap CC](xxx)
 
