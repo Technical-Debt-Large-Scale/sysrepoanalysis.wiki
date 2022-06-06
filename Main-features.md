@@ -8,9 +8,9 @@
 
 ## 2.1. Analysing repository
 
-[Status processing...](xxx)
+[Status processing...](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/repository_processing.png)
 
-[Status analysed](xxx)
+[Status analysed](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/repository_analysed.png)
 
 # 3. Commits and Modified Files
 
