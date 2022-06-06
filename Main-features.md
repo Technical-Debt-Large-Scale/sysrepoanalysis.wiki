@@ -4,7 +4,7 @@
 
 # 2. Repository
 
-[New repository](xxx)
+[New repository](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/new_repository.png)
 
 ## 2.1. Analysing repository
 
