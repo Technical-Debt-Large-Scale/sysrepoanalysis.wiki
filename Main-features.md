@@ -24,19 +24,21 @@
 
 [CC Metric](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/complexity.png)
 
-[FC Metric](xxx)
+[FC Metric](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/frequency.png)
  
-[Metric MLOC](xxx)
+[Metric MLOC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/loc_changes.png)
 
 [Composition Metric](xxx)
 
 # 5. Possible Critical Files
 
-[Critical Files Report](xxx)
+[Critical Files Report](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/possible_critical_files.png)
 
 # 6. Ploting Treemap and metrics heatmap
 
-[Treemap CC](xxx)
+[Treemap CC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemap_complexity.png)
+
+[Treempap Navigation](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemap_navigation.png)
 
 [Treemap FC](xxx)
 
