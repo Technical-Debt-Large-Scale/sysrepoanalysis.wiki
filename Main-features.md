@@ -30,7 +30,7 @@
  
 [Metric MLOC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/loc_changes.png)
 
-[Composition Metric](xxx)
+[Composition Metric](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/composition.png)
 
 # 5. Possible Critical Files
 
