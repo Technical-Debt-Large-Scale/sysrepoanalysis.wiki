@@ -36,7 +36,7 @@
 
 [Critical Files Report](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/possible_critical_files.png)
 
-# 6. Ploting Treemap and metrics heatmap
+# 6. Plotting Treemap and metrics heatmap
 
 [Treemap CC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemap_complexity.png)
 
