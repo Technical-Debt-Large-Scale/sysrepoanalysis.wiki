@@ -18,9 +18,9 @@
 
 [Details Commits](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/details_commits.png)
 
-[All Commits](xxx)
+[All Commits](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/allcommits.png)
 
-[All Modified Files](xxx)
+[All Modified Files](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/allfiles.png)
 
 # 4. Metrics Calculation
 
@@ -42,8 +42,8 @@
 
 [Treempap Navigation](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemap_navigation.png)
 
-[Treemap FC](xxx)
+[Treemap FC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemapfc.png)
 
-[Treemap MLOC](xxx)
+[Treemap MLOC](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemapmloc.png)
 
-[Treemap Composition](xxx)
+[Treemap Composition](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/treemapcomposition.png)
