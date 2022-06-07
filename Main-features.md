@@ -1,4 +1,4 @@
-# 1. Autorization/Authentication
+# 1. Authentication/Autorization
 
 [Register](https://github.com/Technical-Debt-Large-Scale/sysrepoanalysis/blob/main/docs/register.png)
 
